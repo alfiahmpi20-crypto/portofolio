@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f5f5f5;
+    }
+    header {
+      background: #4a4aef;
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    nav {
+      background: white;
+      padding: 10px 20px;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    nav a {
+      text-decoration: none;
+      color: #4a4aef;
+      font-weight: bold;
+    }
+    .section {
+      padding: 50px 20px;
+      max-width: 900px;
+      margin: auto;
+      text-align: center;
+    }
+    .card {
+      background: white;
+      padding: 20px;
+      margin-top: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    /* FOTO BULAT */
+    .profile-pic {
+      width: 150px;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 50%;
+      display: block;
+      margin: 0 auto 20px;
+      border: 4px solid #4a4aef;
+    }
+    footer {
+      background: #4a4aef;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Al fiah</h1>
+    <p>Web Developer | Designer</p>
+  </header>
+
+  <nav>
+    <a href="#about">Tentang</a>
+    <a href="#projects">Hobi</a>
+    <a href="#contact">Kontak</a>
+  </nav>
+
+  <section id="about" class="section">
+    <h2>Tentang saya</h2>
+
+    <!-- Foto profil bulat -->
+    <img src="alfiah.jpg" class="profile-pic">
+
+    <div class="card">
+      <p>Hello! Selamat datang di website saya. Saya Al Fiah, berjurusan Pengembangan Perangkat Lunak dan Gim. Saya sangat suka menonton drakor (drama Korea)!</p>
+    </div>
+  </section>
+
+  <section id="projects" class="section">
+    <h2>Hobi Saya</h2>
+    <div class="card">
+      <p>• Membaca</p>
+      <p>• Menonton drakor</p>
+      <p>• Menonton MV K-pop</p>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <h2>Kontak</h2>
+    <div class="card">
+      <p>Email: alfiahmpii@gmail.com</p>
+      <p>Instagram: @m20pii</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Al fiah. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
